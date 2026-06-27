@@ -23,8 +23,8 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
 
 ### Links
 
-* [Solution](https://www.frontendmentor.io/solutions/ADD-YOUR-SOLUTION-LINK)
-* [Live](https://ADD-YOUR-LIVE-SITE-LINK)
+* [Solution](https://www.frontendmentor.io/solutions/responsive-testimonials-grid-using-html-and-css-grid-otI2A9d159)
+* [Live](https://testimonial-grid-beta-seven.vercel.app/)
 
 ## My process
 
