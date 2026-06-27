@@ -157,6 +157,10 @@ p {
     border: .15rem solid var(--purple-500);
 }
 
+.white , .white-right {
+    box-shadow: 0 .3rem 1rem rgba(0,0,0,0.05);
+}
+
 @media (max-width: 48rem) {
     .grid-container {
         width: min(100%,70rem);
